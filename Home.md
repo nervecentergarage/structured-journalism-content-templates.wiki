@@ -12,10 +12,12 @@ Retrospective notes
 1. Once we established the technologies and very basic UX (responsiveness, menus, etc), it was straight forward to shape what I had into a refined UX. It's a lot harder to do things the other way around-- where we draw out the ideal UX, then start to build the technology to match.
 
 # Build
+1. If you were familiar with the technology, task assignments were accurate in time estimate
 1. Kanbans and GitHub cards were an easy way to track tasks and progress
-1. Found out that we can turn cards into issues. Allowed us to assign people to tasks.
+1. Found out that we can turn cards into issues. Allowed us to assign people to tasks. Should explore extending this functionality to track to milestones.
 1. GitHub actions were a powerful way to automate deployment.
 1. The process needs to allow for adding new task cards as we learn more about the project
 1. There needs to be some way to manage the original project scope as new tasks are added
 1. There needs to be a way to keep related projects in better sync
 1. We need a way to account for a learning curve when dealing with new technologies. Maybe introduce the concept of a range for the times.
+1. Need to explore the best places (wiki, Github, external) to store different project docs.
