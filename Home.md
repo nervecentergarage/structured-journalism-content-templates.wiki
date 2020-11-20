@@ -10,3 +10,12 @@ Retrospective notes
 1. This phase was trivial given the work that was done in the Deploy phase
 1. We were able to roll much of the design work into Deploy without extending Deploy. This may be an optimization possible for most projects.
 1. Once we established the technologies and very basic UX (responsiveness, menus, etc), it was straight forward to shape what I had into a refined UX. It's a lot harder to do things the other way around-- where we draw out the ideal UX, then start to build the technology to match.
+
+# Build
+1. Kanbans and GitHub cards were an easy way to track tasks and progress
+1. Found out that we can turn cards into issues. Allowed us to assign people to tasks.
+1. GitHub actions were a powerful way to automate deployment.
+1. The process needs to allow for adding new task cards as we learn more about the project
+1. There needs to be some way to manage the original project scope as new tasks are added
+1. There needs to be a way to keep related projects in better sync
+1. We need a way to account for a learning curve when dealing with new technologies. Maybe introduce the concept of a range for the times.
